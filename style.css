@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding: 0;
+}
+#heading{
+    font-size: 57px;
+    font-weight: 900;
+    text-decoration: red wavy underline;
+    color:yellow;
+}
+body{
+    background-color: #B13BFF;
+    text-align:center;
+}
+.container{
+    height:70vh;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+.game{
+    display:flex;
+    flex-wrap: wrap;
+    align-items:center;
+    justify-content: center;
+    height:60vmin;
+    width:60vmin;
+    gap:1.5vmin;  
+}
+.box{
+    height:18vmin;/*to come box in next line cover the whole page.*/
+    width:18vmin;
+    font-size: 50px;
+    color:rgb(180, 69, 69);
+    font-weight: 700;
+    border-radius: 15px;
+    border:4px solid black;
+    background-color:chartreuse;
+}
+#reset{
+    height:80px;
+    width:150px;
+    background-color: black;
+    color:white;
+    border-radius: 15px;
+    font-size: 20px;
+}
+#winner{
+    height:70px;
+    width:500px;
+    margin-left: 500px;
+    background-color: black;
+    color:white;
+    visibility:hidden;
+    font-size: 25px;
+    font-weight: 600;
+    text-decoration: red wavy underline;
+}
